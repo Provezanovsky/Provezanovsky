@@ -15,7 +15,7 @@
 
 Sou **analista de negócios e graduando em Engenharia de Software** em Belo Horizonte. Gosto de pegar problemas que começam em planilhas, processos ou conversas com clientes e transformá-los em **dados organizados, fluxos mensuráveis e ferramentas úteis**.
 
-Hoje atuo na **GeoLabor** com desenvolvimento de negócios B2B, inteligência de mercado e CRM. Também trabalho com inteligência comercial na **One Big Media** e projetos de automação e CRM. Meu caminho passa por operações, dados e desenvolvimento — é nessa combinação que busco construir produtos e processos melhores.
+Hoje atuo na **GeoLabor** com desenvolvimento de negócios B2B, inteligência de mercado e CRM. Meu caminho passa por operações, dados e desenvolvimento — é nessa combinação que busco construir produtos e processos melhores.
 
 > **Minha linha de código favorita:** entender o problema → organizar os dados → construir → medir → melhorar.
 
